@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free AI Tools for HR Professionals: 2025 Edition</title>
+    <!-- Use Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Use Tailwind CSS for modern, responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#4b6cb7',
+                        'dark-blue': '#182848',
+                        'light-gray': '#f5f7fa',
+                        'soft-gray': '#e8eaf6',
+                        'main-text': '#333',
+                        'accent-blue': '#3f51b5',
+                        'highlight-yellow': '#ffc107',
+                        'highlight-bg': '#fff8e1',
+                        'teal': '#008080',
+                        'light-teal': '#e0f2f2',
+                        'dark-teal': '#005757'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for the interactive visual */
+        .visual-container {
+            width: 100%;
+            height: 400px;
+            background-color: #f0f4f8;
+            border-radius: 1rem;
+            overflow: hidden;
+            position: relative;
+        }
+
+        #visual-canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .loading-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-size: 1.25rem;
+            color: #4b6cb7;
+            border-radius: 1rem;
+            z-index: 10;
+        }
+
+        .loading-spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #4b6cb7;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-light-gray text-main-text leading-relaxed p-4 md:p-8 font-sans">
+    
+    <!-- Main content container -->
+    <div class="max-w-6xl mx-auto">
+        
+        <!-- Header Section with gradient background -->
+        <header class="relative text-center text-white rounded-xl mb-8 shadow-lg overflow-hidden" style="background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);">
+            <div class="p-8">
+                <h1 class="text-3xl md:text-4xl font-bold mb-1">Free AI Tools for HR Professionals</h1>
+                <p class="absolute top-4 right-6 text-sm opacity-75 font-semibold">by Rajen Patwari</p>
+            </div>
+        </header>
+        
+        <!-- Introduction Section -->
+        <div class="bg-white p-6 rounded-xl mb-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-accent-blue mb-4">Introduction: Working Smarter, Not Harder</h2>
+            <p class="mb-4">As an HR professional with over a decade of experience, I've witnessed firsthand how technology can fundamentally reshape our roles. The most significant shift is the accessibility of AI, which is democratizing powerful capabilities that were once exclusive to large enterprises with massive budgets.</p>
+            <p>This curated list focuses on tools that are either completely free or offer a robust freemium tier, allowing you to start experimenting and adding value immediately, without needing to open a budget request. These tools are perfect for HR professionals at all levels.</p>
+            
+            <div class="bg-highlight-bg p-5 border-l-4 border-highlight-yellow my-6 rounded-md">
+                <h3 class="text-xl font-semibold text-accent-blue mb-2">A Note on the Indian Market</h3>
+                <p>Many of these tools are particularly relevant for the Indian market, offering support for local nuances, language capabilities, and addressing the specific talent and compliance challenges faced by HR teams in India.</p>
+            </div>
+        </div>
+
+        
+        <!-- Category Section: All-Purpose AI Assistants -->
+        <div class="mb-10">
+            <div class="bg-accent-blue text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-robot text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">All-Purpose AI Assistants</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                <!-- Card Component with detailed sections -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">ChatGPT</h3>
+                                <a href="https://chat.openai.com" class="text-accent-blue text-sm hover:underline" target="_blank">chat.openai.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Natural language conversations</li>
+                            <li>Content generation and editing</li>
+                            <li>Knowledge across multiple domains</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Drafting job descriptions & offer letters</li>
+                            <li>Writing internal communications</li>
+                            <li>Creating behavioral interview questions</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Try, "Generate a concise and engaging job description for a remote Senior Software Engineer role in the banking sector."</p>
+                    </div>
+                </div>
+                
+                <!-- Card Component with detailed sections -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">DeepSeek</h3>
+                                <a href="https://www.deepseek.com" class="text-accent-blue text-sm hover:underline" target="_blank">www.deepseek.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>High-performance reasoning</li>
+                            <li>Extremely large context window</li>
+                            <li>Open-source contributions</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Policy document analysis & summarization</li>
+                            <li>Candidate evaluation against job criteria</li>
+                            <li>Creating detailed training content</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Visit the website and ask, "Help me create an onboarding checklist for new remote employees, with a focus on a positive first week experience."</p>
+                    </div>
+                </div>
+                
+                <!-- Card Component with detailed sections -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Gemini</h3>
+                                <a href="https://gemini.google.com" class="text-accent-blue text-sm hover:underline" target="_blank">gemini.google.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Multimodal capabilities (text, image, audio)</li>
+                            <li>Integration with Google services</li>
+                            <li>Real-time, context-aware information</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Market research for compensation and benefits</li>
+                            <li>Generating visuals for presentations</li>
+                            <li>HR trend and competitive analysis</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign in with your Google account. Ask, "What are the latest trends in employee retention strategies for tech startups in 2025?"</p>
+                    </div>
+                </div>
+                
+                <!-- Card Component with detailed sections -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Claude</h3>
+                                <a href="https://claude.ai" class="text-accent-blue text-sm hover:underline" target="_blank">claude.ai</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Exceptional long document handling</li>
+                            <li>Strong conversational memory</li>
+                            <li>Ethical and responsible AI focus</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Detailed policy document review & feedback</li>
+                            <li>Summarizing complex employee handbook sections</li>
+                            <li>Long-form content creation for internal use</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign up and upload a large policy document, then ask for a summary of key points and potential areas for clarification.</p>
+                    </div>
+                </div>
+
+                <!-- Card Component with detailed sections -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Microsoft Copilot</h3>
+                                <a href="https://copilot.microsoft.com" class="text-accent-blue text-sm hover:underline" target="_blank">copilot.microsoft.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Contextual assistance in Microsoft 365 apps</li>
+                            <li>Leverages Microsoft's LLM technology</li>
+                            <li>Generates text, summaries, and presentations</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Summarizing long email threads or documents</li>
+                            <li>Creating employee performance reviews in Word</li>
+                            <li>Drafting meeting agendas and minutes in Teams</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Use the free version integrated into Microsoft's search engine for quick Q&A and content generation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Category Section: Recruitment & Talent Sourcing -->
+        <div class="mb-10">
+            <div class="bg-accent-blue text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-search text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">Recruitment & Talent Sourcing</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">HeroHunt.ai</h3>
+                                <a href="https://herohunt.ai" class="text-accent-blue text-sm hover:underline" target="_blank">herohunt.ai</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Searches multiple platforms (GitHub, Stack Overflow)</li>
+                            <li>Skill-based filtering</li>
+                            <li>Finds passive candidates</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Technical recruiting</li>
+                            <li>Finding developers with specific skills</li>
+                            <li>Building a robust talent pipeline</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Visit the website and type in "Java Developer" to find technical talent instantly.</p>
+                    </div>
+                </div>
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">TalentLyft</h3>
+                                <a href="https://www.talentlyft.com" class="text-accent-blue text-sm hover:underline" target="_blank">www.talentlyft.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Applicant tracking system (ATS)</li>
+                            <li>Sourcing from job boards</li>
+                            <li>Free-tier careers page builder</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Managing entire recruitment funnel</li>
+                            <li>Creating a branded careers site</li>
+                            <li>Finding candidates from multiple sources</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign up for the free trial and start building a simple careers page.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Section: Candidate Screening & Assessment -->
+        <div class="mb-10">
+            <div class="bg-accent-blue text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-video text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">Candidate Screening & Assessment</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Willo</h3>
+                                <a href="https://willo.video" class="text-accent-blue text-sm hover:underline" target="_blank">willo.video</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Asynchronous video interviews</li>
+                            <li>Customized questions & branding</li>
+                            <li>Easy candidate sharing & collaboration</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Pre-screening candidates at scale</li>
+                            <li>Reducing interview scheduling overhead</li>
+                            <li>Assessing communication skills early</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign up for the free plan. Create your first interview and share the unique link with candidates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Category Section: HR Analytics & Reporting -->
+        <div class="mb-10">
+            <div class="bg-accent-blue text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-chart-bar text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">HR Analytics & Reporting</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Google Looker Studio</h3>
+                                <a href="https://lookerstudio.google.com" class="text-accent-blue text-sm hover:underline" target="_blank">lookerstudio.google.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Free data visualization and dashboard tool</li>
+                            <li>Connects to multiple data sources</li>
+                            <li>Interactive reports & real-time collaboration</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>HR metrics dashboards (e.g., time-to-hire)</li>
+                            <li>Employee turnover analysis</li>
+                            <li>Diversity & inclusion metrics tracking</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign in with your Google account and connect a data source like a Google Sheet to build your first dashboard.</p>
+                    </div>
+                </div>
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-table"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Tableau Public</h3>
+                                <a href="https://public.tableau.com" class="text-accent-blue text-sm hover:underline" target="_blank">public.tableau.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Free data visualization software</li>
+                            <li>Connects to Excel, text, and other files</li>
+                            <li>Access to a large library of public data</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Analyzing employee survey results</li>
+                            <li>Building interactive dashboards for leadership</li>
+                            <li>Creating visual stories from HR data</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Download the free desktop application and explore data visualization with your own HR data.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Section: Employee Engagement & L&D -->
+        <div class="mb-10">
+            <div class="bg-accent-blue text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-brain text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">Employee Engagement & Learning</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                 <!-- Card Component -->
+                 <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-accent-blue text-2xl mr-4">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">HeyGen</h3>
+                                <a href="https://www.heygen.com" class="text-accent-blue text-sm hover:underline" target="_blank">www.heygen.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-accent-blue mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>AI video generation from text</li>
+                            <li>Variety of avatars and voices</li>
+                            <li>Simple and intuitive interface</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-accent-blue mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Creating quick training videos</li>
+                            <li>Onboarding video messages from leadership</li>
+                            <li>Internal policy announcement videos</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Sign up for the free plan. Use a script to generate a short welcome video for new hires from a "virtual" CEO.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Section: Specialized HR AI Tools -->
+        <div class="mb-10">
+            <div class="bg-teal text-white p-4 rounded-t-xl flex items-center shadow-md">
+                <i class="fas fa-microchip text-xl"></i>
+                <h2 class="text-xl font-semibold ml-3">Specialized HR AI Tools</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white rounded-b-xl shadow-sm">
+                <!-- Card Component -->
+                <div class="tool-card bg-white rounded-lg overflow-hidden shadow-md border border-soft-gray hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="p-5">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-soft-gray rounded-full flex items-center justify-center font-bold text-teal text-2xl mr-4">
+                                <i class="fas fa-pen-nib"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Scribe</h3>
+                                <a href="https://scribehow.com" class="text-teal text-sm hover:underline" target="_blank">scribehow.com</a>
+                            </div>
+                        </div>
+                        <h4 class="text-base font-semibold text-teal mt-4 mb-2">Key Features</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Automates the creation of how-to guides</li>
+                            <li>Turns a workflow into a step-by-step document</li>
+                            <li>Free plan for individual users</li>
+                        </ul>
+                        <h4 class="text-base font-semibold text-teal mt-3 mb-2">HR Tasks</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm text-gray-600">
+                            <li>Documenting HR processes (e.g., benefits enrollment)</li>
+                            <li>Creating standard operating procedures (SOPs)</li>
+                            <li>Building quick guides for internal software</li>
+                        </ul>
+                        <p class="text-xs text-gray-500 mt-4"><strong>Getting Started:</strong> Add the browser extension and record yourself performing a task to instantly generate a guide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conclusion Section -->
+        <div class="bg-white p-6 rounded-xl mt-8 shadow-sm">
+            <h3 class="text-2xl font-bold mb-3 text-primary-blue">Final Thoughts</h3>
+            <p>The strategic use of these free tools will not only make you more efficient but will also position you as an innovative HR business partner who leverages technology to drive tangible people outcomes. These tools help us move from being administrative to truly strategic.</p>
+            <p class="font-semibold mt-4">Start small: Identify your biggest pain point—whether it's sourcing talent or analyzing attrition—and try just one tool that addresses it. The goal is to work smarter, not harder.</p>
+            <p class="mt-4 text-sm text-gray-600">What free AI tools have you found invaluable in your HR journey? I'd love to hear about your experiences and continue this conversation in the comments!</p>
+        </div>
+        
+        <!-- Footer Section -->
+        <footer class="text-center mt-10 p-5 text-gray-500 text-xs">
+            <p>Created for HR professionals | Information accurate as of 2025</p>
+            <p class="mt-1">Note: Always check the current pricing plans as free tiers and features may change over time.</p>
+        </footer>
+    </div>
+    
+</body>
+</html>
